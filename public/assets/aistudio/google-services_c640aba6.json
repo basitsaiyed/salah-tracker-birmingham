@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "553755089444",
+    "project_id": "salahtracker-ab372",
+    "storage_bucket": "salahtracker-ab372.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553755089444:android:96e34caf675acc2fc396b1",
+        "android_client_info": {
+          "package_name": "com.basitsaiyed.salahtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjP7fE4nkHZCit6k2HFR5yRMK8wEttrsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

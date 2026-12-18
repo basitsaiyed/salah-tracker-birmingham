@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">Salah Tracker</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_history">History</string>
+    <string name="nav_qada">Qada</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Today Screen -->
+    <string name="today_label">Today</string>
+    <string name="prayer_times_birmingham">Prayer Times · Birmingham</string>
+    <string name="begins_jamaat_header">Begins / Jama\'at</string>
+    <string name="jamaat_prefix">Jama\'at %1$s</string>
+    <string name="badge_now">NOW</string>
+    <string name="badge_jamaat">Jama\'at</string>
+    <string name="badge_prayed">Prayed</string>
+    <string name="cd_refresh_timings">Refresh prayer times</string>
+    <string name="cd_toggle_prayed">Toggle prayed status</string>
+    <string name="cd_toggle_jamaat">Toggle prayed with Jamaat</string>
+    <string name="source_mosque">Birmingham Central Mosque</string>
+    <string name="source_secondary">Birmingham Mosque Timetable</string>
+    <string name="source_aladhan">AlAdhan API (Birmingham)</string>
+    <string name="source_cached">Cached Timetable</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Prayer History</string>
+    <string name="metric_streak">Streak</string>
+    <string name="metric_best">Best</string>
+    <string name="metric_consistency">Consistency</string>
+    <string name="daily_completion_rate">Daily Completion Rate</string>
+    <string name="monthly_breakdown_title">Monthly Breakdown by Prayer</string>
+    <string name="legend_perfect">5/5</string>
+    <string name="legend_partial">1–4</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+
+    <!-- Qada & Logs Screens -->
+    <string name="total_qada_missed">Total Qada Missed</string>
+    <string name="record_missed">+ Record Missed</string>
+    <string name="quick_prayer_tally">Quick Prayer Tally</string>
+    <string name="missed_prayers_by_date">Missed Prayers by Date</string>
+    <string name="tap_circle_to_pray">Tap circle to pray</string>
+    <string name="all_qada_caught_up">All Qada Caught Up</string>
+    <string name="all_qada_subtitle">May Allah accept your prayers. Tap + above or log a missed prayer anytime.</string>
+    <string name="record_a_missed_prayer">Record a missed prayer</string>
+    <string name="sheet_title_record">Record Missed Prayer</string>
+    <string name="sheet_title_edit">Edit Missed Prayer</string>
+    <string name="label_prayer">Prayer</string>
+    <string name="label_date_missed">Date Missed</string>
+    <string name="label_reason_optional">Reason / Note (Optional)</string>
+    <string name="hint_reason">Reason or note (e.g. Overslept, Travel, Work)</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_add_missed">Add Missed Prayer</string>
+    <string name="action_save_changes">Save Changes</string>
+    <string name="action_delete">Delete</string>
+    <string name="qada_logs_title">Qada Activity Log</string>
+    <string name="filter_all">All</string>
+    <string name="filter_prayed">Prayed</string>
+    <string name="filter_added">Added</string>
+    <string name="status_missed_added">Missed Added</string>
+    <string name="cd_edit_qada">Edit missed prayer</string>
+    <string name="cd_complete_qada">Mark Qada prayer completed</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings &amp; Breakdown</string>
+    <string name="qada_breakdown_title">Qada Breakdown</string>
+    <string name="appearance_title">Appearance</string>
+    <string name="dark_mode_title">Dark Mode</string>
+    <string name="dark_mode_subtitle">Switch between warm light and deep emerald dark theme</string>
+    <string name="prayer_times_source_title">Prayer Times Source</string>
+    <string name="source_option_mosque_title">4-Tier Mosque Fallback Chain</string>
+    <string name="source_option_mosque_desc">1. Birmingham Central Mosque → 2. Masjid 24/7 &amp; mirror sites → 3. Monthly Timetable Image → 4. AlAdhan API</string>
+    <string name="source_option_aladhan_title">AlAdhan API Only</string>
+    <string name="source_option_aladhan_desc">Uses free AlAdhan calculation for Birmingham Central Mosque coordinates</string>
+    <string name="timetable_image_title">Monthly Timetable Image (Tier 3 Backup)</string>
+    <string name="timetable_image_empty_desc">No image uploaded. Automatically used when centralmosque.org.uk and Masjid 24/7 are unreachable.</string>
+    <string name="timetable_image_upload_button">Upload Timetable Image</string>
+    <string name="timetable_image_replace_button">Replace Image</string>
+    <string name="timetable_image_clear_cd">Remove monthly timetable image</string>
+    <string name="timetable_image_target_month">Image Month</string>
+    <string name="clock_calc_title">Clock &amp; Calculation</string>
+    <string name="format_24h_title">24-Hour Time Format</string>
+    <string name="format_24h_desc">Show 16:10 instead of 4:10 PM</string>
+    <string name="uk_clock_title">Birmingham (UK) Clock</string>
+    <string name="uk_clock_desc">Match Europe/London time for Now &amp; Next countdowns</string>
+    <string name="notifications_title">Prayer Notifications</string>
+    <string name="notify_start_title">Prayer Start Alerts</string>
+    <string name="notify_start_desc">Notify when Fajr, Dhuhr, Asr, Maghrib, and Isha begin</string>
+    <string name="notify_ending_title">20-Min Ending Soon Alerts</string>
+    <string name="notify_ending_desc">Remind 20 minutes before each prayer window ends</string>
+    <string name="permission_needed_title">Notifications Permission Needed</string>
+    <string name="permission_needed_desc">Allow notifications so you never miss a prayer start or ending reminder.</string>
+    <string name="action_enable">Enable</string>
+    <string name="data_export_title">Data &amp; Export</string>
+    <string name="data_export_desc">All prayer logs, Qada records, and preferences are stored locally on your device. Export a backup anytime.</string>
+    <string name="export_json_button">Export JSON Backup</string>
+    <string name="import_json_button">Import JSON Backup</string>
+    <string name="export_csv_button">Export CSV Report</string>
+    <string name="share_summary_button">Share Text Summary</string>
+    <string name="exact_alarm_needed_title">Exact Timing Permission Needed</string>
+    <string name="exact_alarm_needed_desc">Allow exact alarms so prayer start and 20-minute reminders fire right on time.</string>
+    <string name="exact_alarm_banner_text">Allow exact alarms so prayer alerts aren\'t delayed</string>
+    <string name="exact_alarm_dialog_title">Allow Exact Prayer Alarms</string>
+    <string name="exact_alarm_dialog_body">Android blocks exact alarm timing by default, which delays prayer alerts by 5–15 minutes while your phone is idle. Allow \"Alarms &amp; reminders\" so Start and 20-Min alerts fire at the exact minute.</string>
+    <string name="battery_opt_title">Background Battery Mode</string>
+    <string name="battery_opt_unrestricted">Unrestricted (Recommended for on-time alerts)</string>
+    <string name="battery_opt_restricted">Optimized — phone may delay background alerts. Set Battery to Unrestricted in App Info.</string>
+    <string name="battery_opt_action">Battery Settings</string>
+    <string name="daily_sync_title">Daily Timetable &amp; Queue Refresh</string>
+    <string name="daily_sync_desc">Automatically fetches today\'s mosque times and pre-queues all Start &amp; 20-min alerts every day.</string>
+    <string name="queued_alerts_title">Next Pre-Queued Alerts</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_later">Later</string>
+    <string name="test_salah_alert_button">Test Salah Sound &amp; Stacked Alerts</string>
+    <string name="fcm_section_title">Firebase Push (FCM · No Sign-In)</string>
+    <string name="fcm_badge_connected">FCM Connected</string>
+    <string name="fcm_badge_setup_needed">Setup Needed</string>
+    <string name="fcm_setup_needed_desc">Add your Firebase Console google-services.json file and deploy the Cloud Functions morning scraper to wake sleeping phones via high-priority FCM pushes. Local exact alarms remain active as backup.</string>
+    <string name="fcm_connected_desc">Subscribed directly to Birmingham Central Mosque alert topics so high-priority pushes wake Doze at exact start and 20-min ending times.</string>
+    <string name="fcm_token_label">FCM Device Token</string>
+    <string name="fcm_copy_token">Copy Token</string>
+    <string name="fcm_token_copied">FCM device token copied for Firebase Console testing</string>
+    <string name="fcm_sync_button">Sync Topics</string>
+
+    <!-- Notification Channels -->
+    <string name="notif_channel_start_name">Prayer Start Times</string>
+    <string name="notif_channel_start_desc">Alerts when each daily Salah window begins</string>
+    <string name="notif_channel_ending_name">Prayer Ending Soon</string>
+    <string name="notif_channel_ending_desc">Reminders 20 minutes before a prayer window closes</string>
+</resources>

@@ -1,0 +1,25 @@
+{
+  "name": "salah-tracker-functions",
+  "version": "1.0.0",
+  "description": "Birmingham Central Mosque early-morning scraper and exact Cloud Tasks FCM dispatcher",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions,firestore:rules"
+  },
+  "engines": {
+    "node": "20"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "@google-cloud/tasks": "^5.5.0",
+    "firebase-admin": "^13.0.2",
+    "firebase-functions": "^6.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.19",
+    "typescript": "^5.7.3"
+  },
+  "private": true
+}
